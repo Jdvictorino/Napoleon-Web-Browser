@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36930.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Napoleon-Web-Browser", "Napoleon-Web-Browser.csproj", "{FAE7878D-BC7B-4792-AD67-D712B1032110}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FAE7878D-BC7B-4792-AD67-D712B1032110}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FAE7878D-BC7B-4792-AD67-D712B1032110}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FAE7878D-BC7B-4792-AD67-D712B1032110}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FAE7878D-BC7B-4792-AD67-D712B1032110}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {74033AC0-A4BB-4CBA-9A13-6E48F9CD727C}
+	EndGlobalSection
+EndGlobal
